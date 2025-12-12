@@ -11,3 +11,5 @@ Roxygen2: 7.3.3
 Import:
   ggplot2
 LazyData: true
+URL: https://github.com/Riostelle-Delaure/DescLaw
+BugReports: https://github.com/Riostelle-Delaure/DescLaw/issues
