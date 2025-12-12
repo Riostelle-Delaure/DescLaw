@@ -1,0 +1,13 @@
+Package: DescLaw
+Title: Radioactive decay law
+Version: 1.1
+Authors@R: 
+    person("Riostelle", "Love", , "riostelle.love@gmail.com", role = c("aut", "cre"))
+Description: It allows the calculation of the true injected activity, the normalization of PET images, and the accurate computation of SUV and TAC.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Roxygen2: 7.3.3
+Import:
+  ggplot2
+LazyData: true
